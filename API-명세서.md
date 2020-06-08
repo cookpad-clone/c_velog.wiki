@@ -110,3 +110,40 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
 ### Request
 
 ### Response
+```
+
+## 게시물 가져오기
+
+| method | url |
+| --- | --- |
+| GET| `/api/boards/{boardId}` |
+
+## Request cURL
+
+```shell script
+curl --location --request GET 'http://localhost:8080/api/boards/1`
+```
+
+### Request
+
+### Response
+```json
+{
+  "data": [
+    {
+      "userId": "1"
+    },
+    {
+      "content": "안녕하십니까 벨로그 주인장입니다."
+    },
+    {
+      "serires":"시리즈1"
+    },
+    {
+      "tag" : ["name":"태그이름1", "name":"태그이름2"]
+    },
+  ]
+}
+```
+
+
