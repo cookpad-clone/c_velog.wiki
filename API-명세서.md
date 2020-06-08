@@ -1,11 +1,21 @@
 # API 명세서
 
 ## 목차
-
+[1] Users
 1. [GET `/api/users/{userId}`](#사용자-가져오기)
 2. [GET `/api/users`](#사용자-리스트-가져오기)
 3. [POST `/api/users`](#사용자-회원가입)
 4. [DELETE `/api/users/{userId}`](#사용자-회원탈퇴)
+
+
+[2] Boards
+1. [Get `/api/boards/{boardId}`](#게시물-가져오기)
+2. [Get `/api/boards`](#게시물-리스트-가져오기)
+3. [Get `/api/boards/{userId}`](#유저-게시물-리스트-가져오기)
+4. [Get `/api/boards/{series}`](#시리즈-게시물-리스트-가져오기)
+5. [Get `/api/boards/{tag}`](#태그-게시물-리스트-가져오기)
+6. [Post `/api/boards`](#게시물-업로드)
+7. [DELETE `/api/boards/{boardId}`](#게시글-삭제)
 
 ## 사용자 가져오기
 
