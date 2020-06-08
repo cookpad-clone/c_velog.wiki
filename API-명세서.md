@@ -110,7 +110,7 @@ curl --location --request DELETE 'http://localhost:8080/api/users/1'
 ### Request
 
 ### Response
-```
+
 
 ## 게시물 가져오기
 
