@@ -140,7 +140,7 @@ curl --location --request GET 'http://localhost:8080/api/boards/1`
       "serires":"시리즈1"
     },
     {
-      "tag" : ["name":"태그이름1", "name":"태그이름2"]
+      "tag" : [{"name":"태그이름1"}, {"name":"태그이름2"}]
     },
   ]
 }
